@@ -5,12 +5,12 @@ import { CustomCursor } from './components/CustomCursor';
 import { Preloader } from './components/Preloader';
 import { Navbar } from './components/Navbar';
 import { CartModal } from './components/CartModal';
+import { InteractiveBackground } from './components/InteractiveBackground';
 import { HeroSection } from './sections/HeroSection';
-import { SizzleSection } from './sections/SizzleSection';
 import { MainDosaHeroSection } from './sections/MainDosaHeroSection';
 import { InteractiveMenuSection } from './sections/InteractiveMenuSection';
-import { SecretDetailsSection } from './sections/SecretDetailsSection';
-import { FilterCoffeeSection } from './sections/FilterCoffeeSection';
+import { CraftCraftsmanshipSection } from './sections/CraftCraftsmanshipSection';
+import { DegreeCoffeeCraftSection } from './sections/DegreeCoffeeCraftSection';
 import { RameshwaramToBengaluruSection } from './sections/RameshwaramToBengaluruSection';
 import { KalamStorySection } from './sections/KalamStorySection';
 import { TwentyFourHoursSection } from './sections/TwentyFourHoursSection';
@@ -23,7 +23,6 @@ import { Footer } from './components/Footer';
 export default function App() {
   const [cursorMode, setCursorMode] = useState<CursorMode>('DEFAULT');
   const [isGheeMode, setIsGheeMode] = useState(false);
-  const [isLoaded, setIsLoaded] = useState(false);
   const [isCartOpen, setIsCartOpen] = useState(false);
   const [cartItems, setCartItems] = useState<CartItem[]>([]);
 
@@ -92,12 +91,15 @@ export default function App() {
   const totalCartCount = cartItems.reduce((acc, item) => acc + item.quantity, 0);
 
   return (
-    <div className={`min-h-screen bg-[#0b0908] text-[#f4efe8] relative overflow-hidden ${isGheeMode ? 'ghee-mode-active' : ''}`}>
+    <div className={`min-h-screen bg-[#080706] text-[#f4efe8] relative overflow-hidden ${isGheeMode ? 'ghee-mode-active' : ''}`}>
+      {/* Interactive Ambient Mouse Follower */}
+      <InteractiveBackground />
+
       {/* Custom Cursor */}
       <CustomCursor cursorMode={cursorMode} isGheeMode={isGheeMode} />
 
       {/* Preloader */}
-      <Preloader onComplete={() => setIsLoaded(true)} />
+      <Preloader onComplete={() => {}} />
 
       {/* Ghee Mode Special Easter Egg Overlay */}
       <GheeModeOverlay isGheeMode={isGheeMode} onToggle={handleToggleGheeMode} />
@@ -105,24 +107,25 @@ export default function App() {
       {/* Main Experience Navigation */}
       <Navbar
         onCursorChange={setCursorMode}
-        isGheeMode={isGheeMode}
-        onToggleGheeMode={handleToggleGheeMode}
         cartCount={totalCartCount}
         onOpenCart={() => setIsCartOpen(true)}
       />
 
       {/* Main Experience Flow */}
       <main className="relative z-10">
-        <HeroSection onCursorChange={setCursorMode} isGheeMode={isGheeMode} />
-        <SizzleSection onCursorChange={setCursorMode} isGheeMode={isGheeMode} />
+        <HeroSection onCursorChange={setCursorMode} onOpenCart={() => setIsCartOpen(true)} />
         <MainDosaHeroSection onCursorChange={setCursorMode} isGheeMode={isGheeMode} />
         <InteractiveMenuSection
           onCursorChange={setCursorMode}
           isGheeMode={isGheeMode}
           onAddToCart={handleAddToCart}
         />
-        <SecretDetailsSection onCursorChange={setCursorMode} isGheeMode={isGheeMode} />
-        <FilterCoffeeSection onCursorChange={setCursorMode} isGheeMode={isGheeMode} />
+        <CraftCraftsmanshipSection onCursorChange={setCursorMode} isGheeMode={isGheeMode} />
+        <DegreeCoffeeCraftSection
+          onCursorChange={setCursorMode}
+          isGheeMode={isGheeMode}
+          onAddToCart={handleAddToCart}
+        />
         <RameshwaramToBengaluruSection onCursorChange={setCursorMode} isGheeMode={isGheeMode} />
         <KalamStorySection onCursorChange={setCursorMode} isGheeMode={isGheeMode} />
         <TwentyFourHoursSection
@@ -151,4 +154,3 @@ export default function App() {
     </div>
   );
 }
-

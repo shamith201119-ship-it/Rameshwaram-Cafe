@@ -37,12 +37,51 @@ export const MENU_ITEMS: MenuItem[] = [
     category: 'DOSA',
     price: 140,
     description: 'Minimalist perfection. Paper-thin crispy golden dosa lavishly brushed with hot bubbling ghee and roasted podi spices.',
-    image: ASSETS.food.gheePodiMasalaDosa,
+    image: ASSETS.hero.tawaFlame,
     calories: '360 kcal',
     spiciness: 'Fire',
     ingredients: ['Rice Batter', 'Pure Ghee', 'Gunpowder Spice Blend'],
     isGheeSpecial: true,
     preparationTime: '3 mins'
+  },
+  {
+    id: 'dosa-4',
+    name: 'Ghee Mysuru Masala Dosa',
+    category: 'DOSA',
+    price: 165,
+    description: 'Crisp golden crepe spread with spicy garlic red chili chutney on the inside, filled with tempered potato filling.',
+    image: ASSETS.hero.tawaFlame,
+    badge: 'POPULAR',
+    calories: '440 kcal',
+    spiciness: 'Fire',
+    ingredients: ['Batter', 'Red Garlic Chutney', 'Desi Ghee', 'Potato Masala'],
+    isGheeSpecial: true,
+    preparationTime: '4 mins'
+  },
+  {
+    id: 'dosa-5',
+    name: 'Ghee Podi Onion Dosa',
+    category: 'DOSA',
+    price: 165,
+    description: 'Golden dosa loaded with caramelized chopped shallots, green chilies, roasted podi, and bubbling ghee.',
+    image: ASSETS.food.gheePodiMasalaDosa,
+    calories: '410 kcal',
+    spiciness: 'Medium',
+    ingredients: ['Batter', 'Shallots', 'Green Chili', 'Ghee', 'Podi'],
+    isGheeSpecial: true,
+    preparationTime: '4 mins'
+  },
+  {
+    id: 'dosa-6',
+    name: 'Rava Onion Masala Dosa',
+    category: 'DOSA',
+    price: 155,
+    description: 'Net-textured lacey semolina crepe dotted with crushed peppercorns, cumin, cashews, and onions.',
+    image: ASSETS.hero.tawaFlame,
+    calories: '380 kcal',
+    spiciness: 'Mild',
+    ingredients: ['Rava Semolina', 'Cumin', 'Peppercorns', 'Onions', 'Ghee'],
+    preparationTime: '5 mins'
   },
 
   // IDLI
@@ -73,6 +112,32 @@ export const MENU_ITEMS: MenuItem[] = [
     ingredients: ['Fermented Parboiled Rice', 'Urad Dal', 'Fresh White Butter', 'Sambar'],
     preparationTime: '2 mins'
   },
+  {
+    id: 'idli-3',
+    name: 'Ghee Sambar Button Idli Dip',
+    category: 'IDLI',
+    price: 140,
+    description: 'Mini button idlis submerged in a bowl of hot drumstick shallot sambar topped with a ladle of melted ghee.',
+    image: ASSETS.food.buttonIdliSambar,
+    badge: 'COMFORT',
+    calories: '320 kcal',
+    spiciness: 'Medium',
+    ingredients: ['Mini Idli', 'Shallot Sambar', 'Desi Ghee', 'Coriander'],
+    isGheeSpecial: true,
+    preparationTime: '2 mins'
+  },
+  {
+    id: 'idli-4',
+    name: 'Steamed Rava Idli with Saagu',
+    category: 'IDLI',
+    price: 120,
+    description: 'Fragrant semolina idli studded with cashews, mustard seeds, and coriander, served with mixed veg saagu.',
+    image: ASSETS.food.buttonIdliSambar,
+    calories: '290 kcal',
+    spiciness: 'Mild',
+    ingredients: ['Rava', 'Curd', 'Cashews', 'Vegetable Saagu'],
+    preparationTime: '3 mins'
+  },
 
   // VADA
   {
@@ -94,12 +159,37 @@ export const MENU_ITEMS: MenuItem[] = [
     category: 'VADA',
     price: 110,
     description: 'Crispy lentil vadas submerged in a bowl of hot, aromatic drumstick and shallot sambar with a drizzle of pure ghee.',
-    image: ASSETS.food.uddinaVada,
+    image: ASSETS.ingredients.sambar,
     badge: 'COMFORT FOOD',
     calories: '340 kcal',
     spiciness: 'Medium',
     ingredients: ['Uddina Vada', 'Shallot Drumstick Sambar', 'Fresh Coriander', 'Desi Ghee'],
     isGheeSpecial: true,
+    preparationTime: '2 mins'
+  },
+  {
+    id: 'vada-3',
+    name: 'Ghee Podi Masala Vada (2 pcs)',
+    category: 'VADA',
+    price: 100,
+    description: 'Crunchy chana dal patties infused with mint, fennel seeds, onions, and coated in fiery podi butter.',
+    image: ASSETS.food.uddinaVada,
+    calories: '310 kcal',
+    spiciness: 'Fire',
+    ingredients: ['Chana Dal', 'Fennel', 'Mint', 'Ghee', 'Gunpowder Podi'],
+    isGheeSpecial: true,
+    preparationTime: '3 mins'
+  },
+  {
+    id: 'vada-4',
+    name: 'Rasam Vada Dip',
+    category: 'VADA',
+    price: 105,
+    description: 'Crispy uddina vada soaked in tangy hot pepper-garlic rasam, garnished with fresh cilantro.',
+    image: ASSETS.ingredients.sambar,
+    calories: '270 kcal',
+    spiciness: 'Medium',
+    ingredients: ['Uddina Vada', 'Tomato Garlic Rasam', 'Black Pepper'],
     preparationTime: '2 mins'
   },
 
@@ -115,6 +205,20 @@ export const MENU_ITEMS: MenuItem[] = [
     calories: '390 kcal',
     spiciness: 'Mild',
     ingredients: ['Short Grain Rice', 'Moong Dal', 'Roasted Whole Cashews', 'Peppercorns', 'Ghee'],
+    isGheeSpecial: true,
+    preparationTime: '3 mins'
+  },
+  {
+    id: 'pongal-2',
+    name: 'Sweet Sakkarai Pongal',
+    category: 'PONGAL',
+    price: 115,
+    description: 'Traditional sweet rice and moong dal pudding slow-cooked with organic jaggery, cardamom, ghee, and golden raisins.',
+    image: ASSETS.food.venPongal,
+    badge: 'TEMPLE FESTIVAL',
+    calories: '370 kcal',
+    spiciness: 'Mild',
+    ingredients: ['Rice', 'Moong Dal', 'Organic Jaggery', 'Pure Ghee', 'Cardamom', 'Cashews'],
     isGheeSpecial: true,
     preparationTime: '3 mins'
   },
@@ -147,6 +251,18 @@ export const MENU_ITEMS: MenuItem[] = [
     ingredients: ['Steamed Rice', 'Fresh Farm Curd', 'Mustard Seeds', 'Curry Leaves', 'Pomegranate'],
     preparationTime: '2 mins'
   },
+  {
+    id: 'rice-3',
+    name: 'Tangy Lemon Puliyogare Rice',
+    category: 'RICE',
+    price: 120,
+    description: 'Zesty tamarind and roasted sesame spice rice tempered with peanuts, curry leaves, and dried red chilies.',
+    image: ASSETS.food.bisiBeleBath,
+    calories: '350 kcal',
+    spiciness: 'Medium',
+    ingredients: ['Rice', 'Tamarind Extract', 'Peanuts', 'Chana Dal', 'Sesame Oil'],
+    preparationTime: '3 mins'
+  },
 
   // PADDU
   {
@@ -161,6 +277,19 @@ export const MENU_ITEMS: MenuItem[] = [
     spiciness: 'Medium',
     ingredients: ['Fermented Batter', 'Onion', 'Green Chili', 'Ghee', 'Gunpowder Podi'],
     isGheeSpecial: true,
+    preparationTime: '5 mins'
+  },
+  {
+    id: 'paddu-2',
+    name: 'Masala Cheese Paddu (8 pcs)',
+    category: 'PADDU',
+    price: 145,
+    description: 'Crispy appe dumplings filled with gooey melted cheese, chopped green chilies, coriander, and served with coconut chutney.',
+    image: ASSETS.food.crispyPaddu,
+    badge: 'CHEEZY DELIGHT',
+    calories: '360 kcal',
+    spiciness: 'Mild',
+    ingredients: ['Batter', 'Processed Cheese', 'Green Chili', 'Coriander'],
     preparationTime: '5 mins'
   },
 
@@ -191,6 +320,31 @@ export const MENU_ITEMS: MenuItem[] = [
     ingredients: ['Whole Milk', 'Crushed Almonds', 'Kashmiri Saffron', 'Cardamom', 'Pistachios'],
     preparationTime: '2 mins'
   },
+  {
+    id: 'bev-3',
+    name: 'Karupatti Organic Jaggery Coffee',
+    category: 'BEVERAGES',
+    price: 60,
+    description: 'Filter coffee sweetened with organic palm jaggery (karupatti) for an earthy, deep caramel finish.',
+    image: ASSETS.coffee.brassTumbler,
+    badge: 'HEALTHY HERITAGE',
+    calories: '95 kcal',
+    spiciness: 'Mild',
+    ingredients: ['Coffee Decoction', 'Palm Jaggery', 'Boiling Milk'],
+    preparationTime: '2 mins'
+  },
+  {
+    id: 'bev-4',
+    name: 'Spiced Neer Moru (Buttermilk)',
+    category: 'BEVERAGES',
+    price: 45,
+    description: 'Chilled refreshing churned buttermilk seasoned with ginger, green chili, crushed curry leaves, and asafoetida.',
+    image: ASSETS.food.curdRice,
+    calories: '60 kcal',
+    spiciness: 'Mild',
+    ingredients: ['Churned Curd', 'Ginger', 'Curry Leaves', 'Rock Salt', 'Hing'],
+    preparationTime: '1 min'
+  },
 
   // DESSERTS
   {
@@ -206,6 +360,20 @@ export const MENU_ITEMS: MenuItem[] = [
     ingredients: ['Roasted Rava', 'Pure Desi Ghee', 'Saffron', 'Cashews', 'Cardamom'],
     isGheeSpecial: true,
     preparationTime: '2 mins'
+  },
+  {
+    id: 'dessert-2',
+    name: 'Chow Chow Bath (Khara + Kesari)',
+    category: 'DESSERTS',
+    price: 130,
+    description: 'Classic Bengaluru breakfast duo featuring half plate spicy Khara Bath and half plate sweet Ghee Kesari Bath.',
+    image: ASSETS.food.kesariBath,
+    badge: 'BESTSELLER COMBO',
+    calories: '450 kcal',
+    spiciness: 'Medium',
+    ingredients: ['Rava Bath', 'Kesari Bath', 'Ghee', 'Cashews', 'Sambar'],
+    isGheeSpecial: true,
+    preparationTime: '3 mins'
   }
 ];
 
@@ -301,110 +469,107 @@ export const TIMELINE_HOURS: TimelineHour[] = [
     displayTime: '09:00 AM',
     period: 'MORNING',
     title: 'Peak Breakfast Energy',
-    subtitle: 'Thousands of crispy golden crepes served every hour.',
+    subtitle: 'Crispy Benne Dosa crepe cracking under golden butter.',
     recommendedItem: 'Ghee Podi Masala Dosa',
     itemPrice: 160,
     image: ASSETS.food.gheePodiMasalaDosa,
     themeColor: '#d4973b',
-    ambientDescription: 'Sizzling tawas, clinking brass coffee tumblers, and high-octane South Indian breakfast passion.'
+    ambientDescription: 'Over 500 dosas served per hour on roaring hot cast iron tawas.'
   },
   {
     hour: 13,
     displayTime: '01:00 PM',
     period: 'AFTERNOON',
-    title: 'Comfort Meal Savor',
-    subtitle: 'Steaming Bisi Bele Bath and soothing curd rice.',
-    recommendedItem: 'Bisi Bele Bath with Khara Boondi',
+    title: 'Comfort Rice & Spiced Sambars',
+    subtitle: 'Aromatic Bisi Bele Bath and cool tempered curd rice.',
+    recommendedItem: 'Bisi Bele Bath',
     itemPrice: 140,
     image: ASSETS.food.bisiBeleBath,
-    themeColor: '#c27b2b',
-    ambientDescription: 'A balanced feast of tamarind, spices, lentils, and generous ghee drizzles.'
+    themeColor: '#b84d16',
+    ambientDescription: 'Fresh vegetables simmered with custom roasted spices and generous golden ghee.'
   },
   {
     hour: 17,
     displayTime: '05:00 PM',
     period: 'EVENING',
-    title: 'The Filter Coffee Ritual',
-    subtitle: 'Frothy brass tumbler brews paired with crunchy vadas.',
-    recommendedItem: 'Degree Filter Coffee & Uddina Vada',
-    itemPrice: 140,
-    image: ASSETS.coffee.brassTumbler,
-    themeColor: '#8c5025',
-    ambientDescription: 'Decoction poured from high heights, generating velvety foam and rich chicory aromas.'
+    title: 'Crispy Vada & Degree Coffee',
+    subtitle: 'Crunchy Uddina Vadas with piping hot Filter Coffee.',
+    recommendedItem: 'Uddina Vada',
+    itemPrice: 90,
+    image: ASSETS.food.uddinaVada,
+    themeColor: '#e5a83b',
+    ambientDescription: 'Piping hot coffee froth poured high between brass tumblers.'
   },
   {
     hour: 22,
     displayTime: '10:00 PM',
     period: 'NIGHT',
     title: 'Late Night Dosa Craving',
-    subtitle: 'Bengaluru city lights glow as late-night crowds gather.',
-    recommendedItem: 'Open Butter Dosa',
-    itemPrice: 170,
-    image: ASSETS.food.openButterDosa,
-    themeColor: '#281811',
-    ambientDescription: 'The ultimate late-night comfort destination. Crisp, buttery, and intensely flavorful.'
+    subtitle: 'Bustling queues under warm lights enjoying hot idlis.',
+    recommendedItem: 'Ghee Podi Button Idli',
+    itemPrice: 150,
+    image: ASSETS.food.gheePodiIdli,
+    themeColor: '#d4973b',
+    ambientDescription: 'The city winds down while the cafe keeps sizzling till 1 AM.'
   }
 ];
 
 export const SOCIAL_POSTS: SocialPost[] = [
   {
-    id: 'post-1',
-    user: 'Karan Vir',
-    handle: '@karanvir_foodie',
+    id: 'sp-1',
+    user: '@bengaluru.foodie',
+    handle: 'Food Critic',
     platform: 'Instagram',
-    comment: 'The ghee podi masala dosa here is not just food, it is an emotional spiritual experience. Look at that shine!',
-    likes: '14.2k',
+    comment: 'The crunch on their Ghee Podi Dosa is insane. Unmatched in the entire country!',
     image: ASSETS.food.gheePodiMasalaDosa,
-    dishTag: '#GheePodiDosa',
-    verifiedUser: true
+    dishTag: 'Ghee Podi Masala Dosa',
+    likes: '14.2k'
   },
   {
-    id: 'post-2',
-    user: 'Shreya Roy',
-    handle: '@shreyaeats',
+    id: 'sp-2',
+    user: '@coffee_connoisseur',
+    handle: 'Coffee Enthusiast',
     platform: 'Twitter',
-    comment: 'Nothing beats taking a sip of Rameshwaram degree filter coffee at 7 AM. Pure perfection in a brass tumbler.',
-    likes: '8.9k',
+    comment: 'Best filter coffee in South India. The brass tumbler presentation is perfection.',
     image: ASSETS.coffee.brassTumbler,
-    dishTag: '#FilterCoffee',
-    verifiedUser: true
+    dishTag: 'Degree Filter Coffee',
+    likes: '9.8k'
   },
   {
-    id: 'post-3',
-    user: 'Anish Bhat',
-    handle: '@bengaluru.bites',
+    id: 'sp-3',
+    user: '@tech_epicure',
+    handle: 'Indiranagar Resident',
     platform: 'Foodie',
-    comment: '14 button idlis soaked in hot ghee and podi powder. You literally do not need anything else in life.',
-    likes: '21.5k',
+    comment: 'Worth every second in line. That Podi Idli soaked in ghee is heavenly.',
     image: ASSETS.food.gheePodiIdli,
-    dishTag: '#ButtonIdli',
-    verifiedUser: true
+    dishTag: 'Ghee Podi Button Idli',
+    likes: '11.5k'
   }
 ];
 
 export const INGREDIENTS_HIGHLIGHT = [
   {
     word: 'GHEE.',
-    subtitle: '100% PURE CLARIFIED BUTTER',
-    description: 'Directly sourced from grass-fed cows. Poured red-hot over tawas to create an irreplaceable golden crust.',
+    subtitle: '100% DESI COW GHEE',
+    description: 'Clarified butter drizzled generously over cast iron tawas.',
     image: ASSETS.ingredients.ghee
   },
   {
     word: 'PODI.',
-    subtitle: 'FIERY GUNPOWDER SPICE BLEND',
-    description: 'Hand-milled blend of slow-roasted lentils, Kashmiri red chilies, sesame seeds, asafoetida, and rock salt.',
+    subtitle: 'GUNPOWDER SPICE',
+    description: 'Roasted lentils, red chilies, and secret spices.',
     image: ASSETS.ingredients.podi
   },
   {
     word: 'FIRE.',
-    subtitle: 'INTENSE CAST-IRON HEAT',
-    description: 'Heavy seasoned iron tawas kept at precise temperatures to achieve the signature micro-bubble crunch.',
+    subtitle: 'HOT CAST IRON',
+    description: 'Sizzling tawas kept at high heat for maximum crisp.',
     image: ASSETS.ingredients.fire
   },
   {
     word: 'TIME.',
-    subtitle: 'NATURAL 18-HOUR FERMENTATION',
-    description: 'Stone-ground batter fermented in controlled stone pots to yield naturally airy, digestible, cloud-soft idlis.',
-    image: ASSETS.ingredients.time
+    subtitle: '18-HOUR BATTER',
+    description: 'Naturally fermented batter for light, fluffy idlis.',
+    image: ASSETS.ingredients.sambar
   }
 ];

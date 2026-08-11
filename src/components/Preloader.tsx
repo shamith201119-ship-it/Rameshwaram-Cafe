@@ -91,7 +91,7 @@ export const Preloader: React.FC<PreloaderProps> = ({ onComplete }) => {
               THE RAMESHWARAM CAFE
             </h1>
             <p className="font-editorial text-sm md:text-base text-[#c4b5a3] italic">
-              South Indian Soul. Served with Fire.
+              Good food. Made fresh.
             </p>
           </div>
 
@@ -99,7 +99,7 @@ export const Preloader: React.FC<PreloaderProps> = ({ onComplete }) => {
           <div className="w-full flex flex-col md:flex-row justify-between items-end gap-4 text-xs font-mono text-[#a89b8d]">
             <div className="flex items-center gap-2 text-[#d4973b]">
               <Sparkles className="w-4 h-4 animate-spin" />
-              <span>IGNITING TAWAS & DESSERT FLAMES...</span>
+              <span>JUST A SECOND...</span>
             </div>
             <div className="text-4xl md:text-6xl font-serif-title font-bold text-[#f4efe8]">
               {progress}<span className="text-sm font-sans text-[#d4973b] ml-1">%</span>

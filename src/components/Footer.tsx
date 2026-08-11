@@ -16,7 +16,7 @@ export const Footer: React.FC = () => {
             </span>
           </div>
           <p className="font-editorial text-sm text-[#a89b8d] italic leading-relaxed">
-            Authentic South Indian Soul, Served with Fire. 100% Pure Desi Ghee preparation across all outlets.
+            Good South Indian food. Made fresh. 100% pure ghee.
           </p>
         </div>
 
@@ -26,11 +26,11 @@ export const Footer: React.FC = () => {
             EXPLORE
           </h4>
           <ul className="flex flex-col gap-2.5 text-xs font-mono text-[#a89b8d]">
-            <li><a href="#sizzle" className="hover:text-[#f4efe8] transition-colors">THE SIZZLE</a></li>
-            <li><a href="#menu" className="hover:text-[#f4efe8] transition-colors">CULINARY MENU</a></li>
-            <li><a href="#coffee" className="hover:text-[#f4efe8] transition-colors">FILTER COFFEE BREW</a></li>
-            <li><a href="#story" className="hover:text-[#f4efe8] transition-colors">BRAND STORY</a></li>
-            <li><a href="#locations" className="hover:text-[#f4efe8] transition-colors">OUTLET DIRECTORY</a></li>
+            <li><a href="#sizzle" className="hover:text-[#f4efe8] transition-colors">DOSA</a></li>
+            <li><a href="#menu" className="hover:text-[#f4efe8] transition-colors">MENU</a></li>
+            <li><a href="#coffee" className="hover:text-[#f4efe8] transition-colors">FILTER COFFEE</a></li>
+            <li><a href="#story" className="hover:text-[#f4efe8] transition-colors">STORY</a></li>
+            <li><a href="#locations" className="hover:text-[#f4efe8] transition-colors">LOCATIONS</a></li>
           </ul>
         </div>
 
@@ -72,7 +72,7 @@ export const Footer: React.FC = () => {
 
       <div className="max-w-7xl mx-auto pt-8 border-t border-[#1c1611] flex flex-col sm:flex-row items-center justify-between gap-4 text-[10px] font-mono text-[#786b5e]">
         <span>© {new Date().getFullYear()} THE RAMESHWARAM CAFE. ALL RIGHTS RESERVED.</span>
-        <span>CRAFTED WITH SOUL & FIRE</span>
+        <span>MADE FRESH WITH LOVE</span>
       </div>
     </footer>
   );

@@ -31,14 +31,14 @@ export const GheeModeOverlay: React.FC<GheeModeOverlayProps> = ({ isGheeMode, on
               <Droplet className="w-4 h-4" />
             </div>
             <div>
-              <span className="block font-black text-sm">GHEE MODE ACTIVATED!</span>
-              <span className="block text-[10px] font-mono text-[#261d12]">100% PURE DESI GHEE GLOW & TAWA HEAT ON</span>
+              <span className="block font-black text-sm">GHEE MODE ON!</span>
+              <span className="block text-[10px] font-mono text-[#261d12]">Extra ghee glow active</span>
             </div>
             <button
               onClick={onToggle}
               className="ml-2 text-[10px] underline font-mono text-[#0b0908] hover:opacity-75"
             >
-              DISABLE
+              TURN OFF
             </button>
           </motion.div>
         </>

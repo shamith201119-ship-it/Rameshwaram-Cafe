@@ -20,14 +20,14 @@ export const SocialProofSection: React.FC<SocialProofSectionProps> = ({
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#382b20] bg-[#14100c] text-xs font-mono tracking-widest text-[#d4973b] uppercase mb-4">
             <Sparkles className="w-3.5 h-3.5" />
-            <span>COMMUNITY LOVE & CULT REACTION WALL</span>
+            <span>REVIEWS</span>
           </div>
 
           <h2 className="font-serif-title text-4xl sm:text-6xl font-black uppercase tracking-tight text-[#f4efe8] mb-3">
-            THE <span className="text-[#d4973b]">RAMESHWARAM</span> FEVER
+            WHAT <span className="text-[#d4973b]">PEOPLE</span> SAY
           </h2>
           <p className="font-editorial text-lg text-[#c4b5a3] italic">
-            Over 50,000+ daily foodies, travelers, and South Indian breakfast fanatics sharing their love.
+            Real love for real food.
           </p>
         </div>
 
@@ -48,6 +48,7 @@ export const SocialProofSection: React.FC<SocialProofSectionProps> = ({
                 <img
                   src={post.image}
                   alt={post.user}
+                  referrerPolicy="no-referrer"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#14100c] via-transparent to-black/20" />

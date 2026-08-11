@@ -31,7 +31,7 @@ export const FinalCTASection: React.FC<FinalCTASectionProps> = ({
           className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#382b20] bg-[#14100c] text-xs font-mono tracking-widest text-[#d4973b] uppercase mb-8"
         >
           <Sparkles className="w-3.5 h-3.5" />
-          <span>AUTHENTIC SOUTH INDIAN HOSPITALITY</span>
+          <span>SEE YOU SOON</span>
         </motion.div>
 
         <motion.h2
@@ -50,24 +50,25 @@ export const FinalCTASection: React.FC<FinalCTASectionProps> = ({
         <div className="relative w-full max-w-2xl h-64 mx-auto rounded-3xl overflow-hidden border border-[#382b20] shadow-2xl mb-12">
           <img
             src={ASSETS.coffee.brassTumbler}
-            alt="Filter Coffee Heritage"
+            alt="Filter Coffee"
+            referrerPolicy="no-referrer"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#070605] via-transparent to-black/30" />
           <div className="absolute inset-0 flex items-center justify-center font-editorial text-2xl italic text-[#f4efe8]">
-            “The Rameshwaram Promise”
+            “Made fresh with love.”
           </div>
         </div>
       </div>
 
-      {/* "ONE MORE BITE?" Infinite Loop Section (Section 37 requirement) */}
+      {/* "ONE MORE BITE?" Infinite Loop Section */}
       <div className="relative z-10 pt-12 border-t border-[#2d2218] w-full max-w-5xl flex flex-col sm:flex-row items-center justify-between gap-6">
         <div className="text-left">
           <span className="block font-serif-title font-bold text-xl uppercase text-[#f4efe8]">
-            ONE MORE BITE?
+            AGAIN?
           </span>
           <span className="block text-xs font-mono text-[#a89b8d]">
-            RELIVE THE CINEMATIC EXPERIENCE FROM THE TOP
+            Go back to top.
           </span>
         </div>
 
@@ -78,7 +79,7 @@ export const FinalCTASection: React.FC<FinalCTASectionProps> = ({
           className="px-8 py-4 rounded-full bg-[#d4973b] text-[#0b0908] font-serif-title text-xs font-bold uppercase tracking-widest flex items-center gap-3 hover:bg-[#e5a83b] transition-all shadow-xl shadow-[#d4973b]/20 hover:scale-105"
         >
           <RefreshCw className="w-4 h-4" />
-          <span>SCROLL TO TOP</span>
+          <span>BACK TO TOP ↑</span>
           <ArrowUp className="w-4 h-4" />
         </button>
       </div>

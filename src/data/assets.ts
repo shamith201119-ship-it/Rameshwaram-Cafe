@@ -1,5 +1,29 @@
 // Centralized Asset Management for The Rameshwaram Cafe
-// Every image asset is configured here to allow easy updates and swaps.
+// High quality photorealistic imagery
+
+import heroDosaMain from '../assets/images/hero_dosa_main_1785430397599.jpg';
+import gheePodiIdli from '../assets/images/ghee_podi_idli_1785430413629.jpg';
+import filterCoffeeBrass from '../assets/images/filter_coffee_brass_1785430427374.jpg';
+import vadaPongalCombo from '../assets/images/vada_pongal_combo_1785430446393.jpg';
+import gheeTawaPour from '../assets/images/ghee_tawa_pour_1785430460087.jpg';
+import bisiBeleKesari from '../assets/images/bisi_bele_kesari_1785430487296.jpg';
+import crispyPadduAppe from '../assets/images/crispy_paddu_appe_1785430501569.jpg';
+import rameshwaramCoast from '../assets/images/rameshwaram_coast_1785430515526.jpg';
+
+// New specialized photorealistic food & location assets
+import podiSpiceGunpowder from '../assets/images/podi_spice_gunpowder_1785517232215.jpg';
+import freshChutneysTrio from '../assets/images/fresh_chutneys_trio_1785517261397.jpg';
+import buttonIdliSambar from '../assets/images/button_idli_sambar_1785517276888.jpg';
+import uddinaVadaCrispy from '../assets/images/uddina_vada_crispy_1785517290059.jpg';
+import venPongalGhee from '../assets/images/ven_pongal_ghee_1785517302935.jpg';
+import curdRiceComfort from '../assets/images/curd_rice_comfort_1785517318595.jpg';
+import badamMilkHot from '../assets/images/badam_milk_hot_1785517330999.jpg';
+import rameshwaramCafeStorefront from '../assets/images/rameshwaram_cafe_storefront_1785517353698.jpg';
+import drApjKalamLegacy from '../assets/images/dr_apj_kalam_legacy_1785517369037.jpg';
+import slowCookedSambarPot from '../assets/images/slow_cooked_sambar_pot_1785517384323.jpg';
+import liveTawaFlameCraft from '../assets/images/live_tawa_flame_craft_1785517398958.jpg';
+
+import rameshwaramTransitionImage from '../assets/images/rameshwaram_to_bangalore_transition_1786455350203.jpg';
 
 export const ASSETS = {
   brand: {
@@ -8,47 +32,52 @@ export const ASSETS = {
     motto: 'South Indian Soul. Served with Fire.',
   },
   hero: {
-    dosaMain: 'https://images.unsplash.com/photo-1668236543090-82eba5ee5976?q=80&w=1600&auto=format&fit=crop', // Golden Crispy Dosa
-    steamParticleBg: 'https://images.unsplash.com/photo-1541544741938-0af808871cc0?q=80&w=1600&auto=format&fit=crop',
-    gheeDrizzle: 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?q=80&w=1200&auto=format&fit=crop',
-    tawaFlame: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=1400&auto=format&fit=crop',
+    dosaMain: heroDosaMain,
+    steamParticleBg: gheeTawaPour,
+    gheeDrizzle: liveTawaFlameCraft,
+    tawaFlame: liveTawaFlameCraft,
   },
   food: {
-    gheePodiMasalaDosa: 'https://images.unsplash.com/photo-1668236543090-82eba5ee5976?q=80&w=1000&auto=format&fit=crop',
-    openButterDosa: 'https://images.unsplash.com/photo-1630383249896-424e482df921?q=80&w=1000&auto=format&fit=crop',
-    gheePodiIdli: 'https://images.unsplash.com/photo-1589301760014-d929f3979dbc?q=80&w=1000&auto=format&fit=crop',
-    buttonIdliSambar: 'https://images.unsplash.com/photo-1516714435131-44d6b64dc6a2?q=80&w=1000&auto=format&fit=crop',
-    uddinaVada: 'https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?q=80&w=1000&auto=format&fit=crop',
-    venPongal: 'https://images.unsplash.com/photo-1626074353765-517a681e40be?q=80&w=1000&auto=format&fit=crop',
-    bisiBeleBath: 'https://images.unsplash.com/photo-1596797038530-2c107229654b?q=80&w=1000&auto=format&fit=crop',
-    curdRice: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?q=80&w=1000&auto=format&fit=crop',
-    crispyPaddu: 'https://images.unsplash.com/photo-1601050690597-df0568f70950?q=80&w=1000&auto=format&fit=crop',
-    filterCoffee: 'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=1000&auto=format&fit=crop',
-    badamMilk: 'https://images.unsplash.com/photo-1572490122747-3968b75cc699?q=80&w=1000&auto=format&fit=crop',
-    kesariBath: 'https://images.unsplash.com/photo-1589119908995-c6837fa14848?q=80&w=1000&auto=format&fit=crop',
-    gulabJamun: 'https://images.unsplash.com/photo-1601050690597-df0568f70950?q=80&w=1000&auto=format&fit=crop',
+    gheePodiMasalaDosa: heroDosaMain,
+    openButterDosa: heroDosaMain,
+    gheePodiIdli: gheePodiIdli,
+    buttonIdliSambar: buttonIdliSambar,
+    uddinaVada: uddinaVadaCrispy,
+    venPongal: venPongalGhee,
+    bisiBeleBath: bisiBeleKesari,
+    curdRice: curdRiceComfort,
+    crispyPaddu: crispyPadduAppe,
+    filterCoffee: filterCoffeeBrass,
+    badamMilk: badamMilkHot,
+    kesariBath: bisiBeleKesari,
+    gulabJamun: bisiBeleKesari,
+    chutneys: freshChutneysTrio,
+    podi: podiSpiceGunpowder,
   },
   ingredients: {
-    ghee: 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?q=80&w=1200&auto=format&fit=crop',
-    podi: 'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?q=80&w=1200&auto=format&fit=crop',
-    fire: 'https://images.unsplash.com/photo-1519751138061-ce969d375373?q=80&w=1200&auto=format&fit=crop',
-    time: 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1200&auto=format&fit=crop',
+    ghee: gheeTawaPour,
+    podi: podiSpiceGunpowder,
+    fire: liveTawaFlameCraft,
+    sambar: slowCookedSambarPot,
+    time: slowCookedSambarPot,
   },
   coffee: {
-    brassTumbler: 'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=1400&auto=format&fit=crop',
-    frothPour: 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1400&auto=format&fit=crop',
+    brassTumbler: filterCoffeeBrass,
+    frothPour: filterCoffeeBrass,
+    badamMilk: badamMilkHot,
   },
   story: {
-    rameshwaramCoast: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop',
-    templeSunrise: 'https://images.unsplash.com/photo-1609766857041-ed402ea8069a?q=80&w=1600&auto=format&fit=crop',
-    bengaluruCity: 'https://images.unsplash.com/photo-1596176530529-78163a4f7af2?q=80&w=1600&auto=format&fit=crop',
-    kalamLegacy: 'https://images.unsplash.com/photo-1532012197267-da84d127e765?q=80&w=1600&auto=format&fit=crop',
+    rameshwaramCoast: rameshwaramCoast,
+    templeSunrise: rameshwaramCoast,
+    bengaluruCity: rameshwaramCafeStorefront,
+    kalamLegacy: drApjKalamLegacy,
+    transitionArtwork: rameshwaramTransitionImage,
   },
   outlets: {
-    indiranagar: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=1000&auto=format&fit=crop',
-    jpNagar: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1000&auto=format&fit=crop',
-    whitefield: 'https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=1000&auto=format&fit=crop',
-    hyderabad: 'https://images.unsplash.com/photo-1543007630-9710e4a00a20?q=80&w=1000&auto=format&fit=crop',
-    dubai: 'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=1000&auto=format&fit=crop',
+    indiranagar: rameshwaramCafeStorefront,
+    jpNagar: rameshwaramCafeStorefront,
+    whitefield: rameshwaramCafeStorefront,
+    hyderabad: rameshwaramCafeStorefront,
+    dubai: rameshwaramCafeStorefront,
   }
 };

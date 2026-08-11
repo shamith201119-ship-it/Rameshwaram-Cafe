@@ -64,7 +64,7 @@ export const CartModal: React.FC<CartModalProps> = ({
             <div className="flex items-center gap-2">
               <ShoppingBag className="w-5 h-5 text-[#d4973b]" />
               <span className="font-serif-title font-bold text-base uppercase tracking-wider text-[#f4efe8]">
-                YOUR ORDER BAG
+                YOUR BAG
               </span>
             </div>
             <button
@@ -84,24 +84,24 @@ export const CartModal: React.FC<CartModalProps> = ({
                 <CheckCircle2 className="w-8 h-8" />
               </div>
               <h3 className="font-serif-title text-2xl font-bold uppercase text-[#f4efe8]">
-                ORDER CONFIRMED!
+                ORDER PLACED!
               </h3>
               <p className="font-editorial text-sm text-[#c4b5a3] italic">
-                Your order is being prepared hot on our tawas at {selectedOutlet}. Enjoy the sizzle!
+                Your food is being prepared at {selectedOutlet}. Enjoy!
               </p>
             </div>
           ) : cartItems.length === 0 ? (
             <div className="my-auto text-center py-12 text-[#a89b8d] flex flex-col items-center gap-3">
               <ShoppingBag className="w-12 h-12 text-[#382b20]" />
               <p className="font-serif-title text-sm uppercase">YOUR BAG IS EMPTY</p>
-              <p className="text-xs font-mono text-[#786b5e]">Add crispy dosas, button idlis, or filter coffee from the menu.</p>
+              <p className="text-xs font-mono text-[#786b5e]">Pick something tasty from the menu.</p>
             </div>
           ) : (
             <div className="flex-1 overflow-y-auto py-6 flex flex-col gap-4">
               {/* Outlet Selector */}
               <div className="p-4 rounded-xl bg-[#14100c] border border-[#2d2218]">
                 <label className="text-[10px] font-mono text-[#d4973b] uppercase block mb-1">
-                  SELECT PREPARATION OUTLET
+                  PICK AN OUTLET
                 </label>
                 <select
                   value={selectedOutlet}
@@ -125,6 +125,7 @@ export const CartModal: React.FC<CartModalProps> = ({
                   <img
                     src={item.menuItem.image}
                     alt={item.menuItem.name}
+                    referrerPolicy="no-referrer"
                     className="w-14 h-14 rounded-lg object-cover"
                   />
                   <div className="flex-1">
@@ -185,7 +186,7 @@ export const CartModal: React.FC<CartModalProps> = ({
                 className="w-full py-4 rounded-xl bg-[#d4973b] text-[#0b0908] font-serif-title font-bold text-xs uppercase tracking-widest flex items-center justify-center gap-2 hover:bg-[#e5a83b] transition-all shadow-xl shadow-[#d4973b]/20 mt-2"
               >
                 <Sparkles className="w-4 h-4" />
-                PLACE ORDER (₹{total})
+                ORDER NOW (₹{total})
               </button>
             </div>
           )}

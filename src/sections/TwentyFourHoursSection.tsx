@@ -28,14 +28,14 @@ export const TwentyFourHoursSection: React.FC<TwentyFourHoursSectionProps> = ({
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#382b20] bg-[#14100c] text-xs font-mono tracking-widest text-[#d4973b] uppercase mb-4">
             <Clock className="w-3.5 h-3.5" />
-            <span>INTERACTIVE ALL-DAY CHRONICLE</span>
+            <span>ALL DAY</span>
           </div>
 
           <h2 className="font-serif-title text-4xl sm:text-6xl font-black uppercase tracking-tight text-[#f4efe8] mb-3">
-            THE <span className="text-[#d4973b]">24-HOUR</span> ENERGY
+            MORNING TO <span className="text-[#d4973b]">NIGHT</span>
           </h2>
           <p className="font-editorial text-lg text-[#c4b5a3] italic">
-            Select a hour to experience how our kitchens shift ambient lighting, tawa fires, and aromas from dawn till dusk.
+            Fresh food from 6:30 AM to 1:00 AM. Select a time to see what's cooking.
           </p>
         </div>
 
@@ -77,6 +77,7 @@ export const TwentyFourHoursSection: React.FC<TwentyFourHoursSectionProps> = ({
               <img
                 src={activeTimeline.image}
                 alt={activeTimeline.title}
+                referrerPolicy="no-referrer"
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#14100c] via-transparent to-black/30" />
@@ -89,7 +90,7 @@ export const TwentyFourHoursSection: React.FC<TwentyFourHoursSectionProps> = ({
             {/* Information */}
             <div className="lg:col-span-6 flex flex-col gap-4 text-left">
               <span className="text-xs font-mono tracking-widest text-[#d4973b] uppercase">
-                {activeTimeline.displayTime} // {activeTimeline.period}
+                {activeTimeline.displayTime} • {activeTimeline.period}
               </span>
               <h3 className="font-serif-title text-3xl font-bold uppercase text-[#f4efe8]">
                 {activeTimeline.title}
